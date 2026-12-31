@@ -29,6 +29,16 @@
         "website-id": 1,
         "website-name": "Main Website"
       }
+    },
+    "/test/": {
+      "headers": {
+        "all": { "Store": "test" },
+        "cs": {
+          "Magento-Website-Code": "test",
+          "Magento-Store-Code": "test",
+          "Magento-Store-View-Code": "test"
+        }
+      }
     }
   }
 }
