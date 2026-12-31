@@ -252,6 +252,8 @@ async function loadLazy(doc) {
   await loadCommerceLazy();
 
   loadCSS(`${window.hlx.codeBasePath}/styles/lazy-styles.css`);
+  loadCSS(`${window.hlx.codeBasePath}/styles/recent-sales.css`);
+  import('./recent-sales.js').then((mod) => mod.default());
   loadFonts();
 }
 
